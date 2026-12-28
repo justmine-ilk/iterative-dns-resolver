@@ -1,0 +1,281 @@
+name,broken_zone,fault,broken_servers,expected,seconds,error,status,found,kind,correct
+github.com,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+github.com,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+github.com,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+github.com,.,"one left, others silent",12,not broken,14.3,,NOERROR,not broken,,True
+github.com,.,"one left, others mixed",12,not broken,10.3,,NOERROR,not broken,,True
+github.com,com,silent,13,com,16.2,more than 15 seconds,SERVFAIL,com,silent,True
+github.com,com,refused,13,com,0.2,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+github.com,com,mixed,13,com,14.2,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+github.com,com,"one left, others silent",12,not broken,16.2,more than 15 seconds,SERVFAIL,com,silent,False
+github.com,com,"one left, others mixed",12,not broken,12.3,,NOERROR,not broken,,True
+github.com,github.com,silent,8,github.com,15.6,more than 15 seconds,SERVFAIL,github.com,silent,True
+github.com,github.com,refused,8,github.com,1.9,no server of zone github.com could answer for github.com,SERVFAIL,github.com,refused,True
+github.com,github.com,mixed,8,github.com,15.9,more than 15 seconds,SERVFAIL,github.com,silent,True
+github.com,github.com,"one left, others silent",7,not broken,13.5,,NOERROR,not broken,,True
+github.com,github.com,"one left, others mixed",7,not broken,7.1,,NOERROR,not broken,,True
+www.python.org,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+www.python.org,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.python.org,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.python.org,.,"one left, others silent",12,not broken,16.2,more than 15 seconds,SERVFAIL,unknown,,False
+www.python.org,.,"one left, others mixed",12,not broken,2.5,,NOERROR,not broken,,True
+www.python.org,org,silent,6,org,16.1,more than 15 seconds,SERVFAIL,org,silent,True
+www.python.org,org,refused,6,org,0.1,no server of zone org could answer for www.python.org,SERVFAIL,org,refused,True
+www.python.org,org,mixed,6,org,12.0,no server of zone org could answer for www.python.org,SERVFAIL,org,silent,True
+www.python.org,org,"one left, others silent",5,not broken,2.6,,NOERROR,not broken,,True
+www.python.org,org,"one left, others mixed",5,not broken,4.8,,NOERROR,not broken,,True
+www.python.org,python.org,silent,4,python.org,15.4,more than 15 seconds,SERVFAIL,python.org,silent,True
+www.python.org,python.org,refused,4,python.org,0.9,no server of zone python.org could answer for www.python.org,SERVFAIL,python.org,refused,True
+www.python.org,python.org,mixed,4,python.org,9.5,no server of zone python.org could answer for www.python.org,SERVFAIL,python.org,silent,True
+www.python.org,python.org,"one left, others silent",3,not broken,0.5,,NOERROR,not broken,,True
+www.python.org,python.org,"one left, others mixed",3,not broken,0.8,,NOERROR,not broken,,True
+www.python.org,net,silent,13,net,16.3,more than 15 seconds,SERVFAIL,net,silent,True
+www.python.org,net,refused,13,net,0.3,gave up on zone net after 13 tries,SERVFAIL,net,refused,True
+www.python.org,net,mixed,13,net,14.2,gave up on zone net after 13 tries,SERVFAIL,net,silent,True
+www.python.org,net,"one left, others silent",12,not broken,0.6,,NOERROR,not broken,,True
+www.python.org,net,"one left, others mixed",12,not broken,2.5,,NOERROR,not broken,,True
+www.python.org,fastly.net,silent,4,fastly.net,16.5,no server of zone fastly.net could answer for dualstack.python.map.fastly.net,SERVFAIL,fastly.net,silent,True
+www.python.org,fastly.net,refused,4,fastly.net,0.5,no server of zone fastly.net could answer for dualstack.python.map.fastly.net,SERVFAIL,fastly.net,refused,True
+www.python.org,fastly.net,mixed,4,fastly.net,8.7,no server of zone fastly.net could answer for dualstack.python.map.fastly.net,SERVFAIL,fastly.net,silent,True
+www.python.org,fastly.net,"one left, others silent",3,not broken,2.7,,NOERROR,not broken,,True
+www.python.org,fastly.net,"one left, others mixed",3,not broken,0.5,,NOERROR,not broken,,True
+vnu.edu.vn,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+vnu.edu.vn,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+vnu.edu.vn,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+vnu.edu.vn,.,"one left, others silent",12,not broken,8.3,,NOERROR,not broken,,True
+vnu.edu.vn,.,"one left, others mixed",12,not broken,0.4,,NOERROR,not broken,,True
+vnu.edu.vn,vn,silent,8,vn,16.0,more than 15 seconds,SERVFAIL,vn,silent,True
+vnu.edu.vn,vn,refused,8,vn,0.1,no server of zone vn could answer for vnu.edu.vn,SERVFAIL,vn,refused,True
+vnu.edu.vn,vn,mixed,8,vn,16.0,no server of zone vn could answer for vnu.edu.vn,SERVFAIL,vn,silent,True
+vnu.edu.vn,vn,"one left, others silent",7,not broken,8.3,,NOERROR,not broken,,True
+vnu.edu.vn,vn,"one left, others mixed",7,not broken,0.1,,NOERROR,not broken,,True
+vnu.edu.vn,vnu.edu.vn,silent,1,vnu.edu.vn,4.0,no server of zone vnu.edu.vn could answer for vnu.edu.vn,SERVFAIL,vnu.edu.vn,silent,True
+vnu.edu.vn,vnu.edu.vn,refused,1,vnu.edu.vn,0.0,no server of zone vnu.edu.vn could answer for vnu.edu.vn,SERVFAIL,vnu.edu.vn,refused,True
+vnu.edu.vn,vnu.edu.vn,mixed,1,vnu.edu.vn,4.0,no server of zone vnu.edu.vn could answer for vnu.edu.vn,SERVFAIL,vnu.edu.vn,silent,True
+vnu.edu.vn,vnu.edu.vn,"one left, others silent",0,not broken,0.2,,NOERROR,not broken,,True
+vnu.edu.vn,vnu.edu.vn,"one left, others mixed",0,not broken,0.1,,NOERROR,not broken,,True
+tuoitre.vn,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+tuoitre.vn,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+tuoitre.vn,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+tuoitre.vn,.,"one left, others silent",12,not broken,16.0,more than 15 seconds,SERVFAIL,tuoitre.vn,noaddress,False
+tuoitre.vn,.,"one left, others mixed",12,not broken,4.4,,NOERROR,not broken,,True
+tuoitre.vn,vn,silent,8,vn,16.3,more than 15 seconds,SERVFAIL,vn,silent,True
+tuoitre.vn,vn,refused,8,vn,0.1,no server of zone vn could answer for tuoitre.vn,SERVFAIL,vn,refused,True
+tuoitre.vn,vn,mixed,8,vn,16.1,no server of zone vn could answer for tuoitre.vn,SERVFAIL,vn,silent,True
+tuoitre.vn,vn,"one left, others silent",7,not broken,6.6,,NOERROR,not broken,,True
+tuoitre.vn,vn,"one left, others mixed",7,not broken,0.5,,NOERROR,not broken,,True
+tuoitre.vn,com,silent,13,com,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+tuoitre.vn,com,refused,13,com,0.3,no server of zone tuoitre.vn could answer for tuoitre.vn,SERVFAIL,com,refused,True
+tuoitre.vn,com,mixed,13,com,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+tuoitre.vn,com,"one left, others silent",12,not broken,16.2,more than 15 seconds,SERVFAIL,com,silent,False
+tuoitre.vn,com,"one left, others mixed",12,not broken,2.6,,NOERROR,not broken,,True
+tuoitre.vn,cloudflare.com,silent,10,cloudflare.com,16.3,more than 15 seconds,SERVFAIL,cloudflare.com,silent,True
+tuoitre.vn,cloudflare.com,refused,10,cloudflare.com,0.3,no server of zone tuoitre.vn could answer for tuoitre.vn,SERVFAIL,cloudflare.com,refused,True
+tuoitre.vn,cloudflare.com,mixed,10,cloudflare.com,16.4,more than 15 seconds,SERVFAIL,cloudflare.com,silent,True
+tuoitre.vn,cloudflare.com,"one left, others silent",9,not broken,16.3,more than 15 seconds,SERVFAIL,cloudflare.com,silent,False
+tuoitre.vn,cloudflare.com,"one left, others mixed",9,not broken,0.6,,NOERROR,not broken,,True
+tuoitre.vn,tuoitre.vn,silent,6,tuoitre.vn,16.5,more than 15 seconds,SERVFAIL,tuoitre.vn,silent,True
+tuoitre.vn,tuoitre.vn,refused,6,tuoitre.vn,0.5,no server of zone tuoitre.vn could answer for tuoitre.vn,SERVFAIL,tuoitre.vn,refused,True
+tuoitre.vn,tuoitre.vn,mixed,6,tuoitre.vn,12.5,no server of zone tuoitre.vn could answer for tuoitre.vn,SERVFAIL,tuoitre.vn,silent,True
+tuoitre.vn,tuoitre.vn,"one left, others silent",5,not broken,8.4,,NOERROR,not broken,,True
+tuoitre.vn,tuoitre.vn,"one left, others mixed",5,not broken,6.5,,NOERROR,not broken,,True
+www.apple.com,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+www.apple.com,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.apple.com,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.apple.com,.,"one left, others silent",12,not broken,16.0,more than 15 seconds,SERVFAIL,.,network,False
+www.apple.com,.,"one left, others mixed",12,not broken,13.1,,NOERROR,not broken,,True
+www.apple.com,com,silent,13,com or net,16.2,more than 15 seconds,SERVFAIL,com,silent,True
+www.apple.com,com,refused,13,com or net,0.1,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+www.apple.com,com,mixed,13,com or net,14.2,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+www.apple.com,com,"one left, others silent",12,not broken,16.2,more than 15 seconds,SERVFAIL,com,silent,False
+www.apple.com,com,"one left, others mixed",12,not broken,16.9,more than 15 seconds,SERVFAIL,net,silent,False
+www.apple.com,apple.com,silent,4,apple.com or aaplimg.com,16.5,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,silent,True
+www.apple.com,apple.com,refused,4,apple.com or aaplimg.com,0.4,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,refused,True
+www.apple.com,apple.com,mixed,4,apple.com or aaplimg.com,8.3,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,silent,True
+www.apple.com,apple.com,"one left, others silent",3,not broken,11.5,,NOERROR,not broken,,True
+www.apple.com,apple.com,"one left, others mixed",3,not broken,9.4,,NOERROR,not broken,,True
+www.apple.com,aaplimg.com,silent,4,apple.com or aaplimg.com,16.3,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,silent,True
+www.apple.com,aaplimg.com,refused,4,apple.com or aaplimg.com,0.5,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,refused,True
+www.apple.com,aaplimg.com,mixed,4,apple.com or aaplimg.com,8.1,no server of zone apple.com could answer for www.apple.com,SERVFAIL,apple.com,silent,True
+www.apple.com,aaplimg.com,"one left, others silent",3,not broken,9.1,,NOERROR,not broken,,True
+www.apple.com,aaplimg.com,"one left, others mixed",3,not broken,5.5,,NOERROR,not broken,,True
+www.apple.com,v.aaplimg.com,silent,4,v.aaplimg.com,16.8,no server of zone v.aaplimg.com could answer for www-apple-com.v.aaplimg.com,SERVFAIL,v.aaplimg.com,silent,True
+www.apple.com,v.aaplimg.com,refused,4,v.aaplimg.com,0.9,no server of zone v.aaplimg.com could answer for www-apple-com.v.aaplimg.com,SERVFAIL,v.aaplimg.com,refused,True
+www.apple.com,v.aaplimg.com,mixed,4,v.aaplimg.com,8.9,no server of zone v.aaplimg.com could answer for www-apple-com.v.aaplimg.com,SERVFAIL,v.aaplimg.com,silent,True
+www.apple.com,v.aaplimg.com,"one left, others silent",3,not broken,3.5,,NOERROR,not broken,,True
+www.apple.com,v.aaplimg.com,"one left, others mixed",3,not broken,3.8,,NOERROR,not broken,,True
+www.apple.com,net,silent,13,com or net,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+www.apple.com,net,refused,13,com or net,0.2,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+www.apple.com,net,mixed,13,com or net,14.1,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+www.apple.com,net,"one left, others silent",12,not broken,9.4,,NOERROR,not broken,,True
+www.apple.com,net,"one left, others mixed",12,not broken,16.4,more than 15 seconds,SERVFAIL,unknown,,False
+www.apple.com,edgekey.net,silent,8,edgekey.net,15.2,more than 15 seconds,SERVFAIL,edgekey.net,silent,True
+www.apple.com,edgekey.net,refused,8,edgekey.net,1.0,no server of zone edgekey.net could answer for www.apple.com.edgekey.net,SERVFAIL,edgekey.net,refused,True
+www.apple.com,edgekey.net,mixed,8,edgekey.net,15.2,more than 15 seconds,SERVFAIL,edgekey.net,silent,True
+www.apple.com,edgekey.net,"one left, others silent",7,not broken,7.1,,NOERROR,not broken,,True
+www.apple.com,edgekey.net,"one left, others mixed",7,not broken,3.4,,NOERROR,not broken,,True
+www.apple.com,akamaiedge.net,silent,8,akamaiedge.net,15.4,more than 15 seconds,SERVFAIL,akamaiedge.net,silent,True
+www.apple.com,akamaiedge.net,refused,8,akamaiedge.net,1.4,no server of zone akamaiedge.net could answer for e6858.dsce9.akamaiedge.net,SERVFAIL,akamaiedge.net,refused,True
+www.apple.com,akamaiedge.net,mixed,8,akamaiedge.net,15.5,more than 15 seconds,SERVFAIL,akamaiedge.net,silent,True
+www.apple.com,akamaiedge.net,"one left, others silent",7,not broken,9.3,,NOERROR,not broken,,True
+www.apple.com,akamaiedge.net,"one left, others mixed",7,not broken,7.3,,NOERROR,not broken,,True
+www.apple.com,dsce9.akamaiedge.net,silent,8,dsce9.akamaiedge.net,15.1,more than 15 seconds,SERVFAIL,dsce9.akamaiedge.net,silent,True
+www.apple.com,dsce9.akamaiedge.net,refused,8,dsce9.akamaiedge.net,1.6,no server of zone dsce9.akamaiedge.net could answer for e6858.dsce9.akamaiedge.net,SERVFAIL,dsce9.akamaiedge.net,refused,True
+www.apple.com,dsce9.akamaiedge.net,mixed,8,dsce9.akamaiedge.net,15.2,more than 15 seconds,SERVFAIL,dsce9.akamaiedge.net,silent,True
+www.apple.com,dsce9.akamaiedge.net,"one left, others silent",7,not broken,5.4,,NOERROR,not broken,,True
+www.apple.com,dsce9.akamaiedge.net,"one left, others mixed",7,not broken,1.7,,NOERROR,not broken,,True
+stackoverflow.com,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+stackoverflow.com,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+stackoverflow.com,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+stackoverflow.com,.,"one left, others silent",12,not broken,10.4,,NOERROR,not broken,,True
+stackoverflow.com,.,"one left, others mixed",12,not broken,12.4,,NOERROR,not broken,,True
+stackoverflow.com,com,silent,13,com,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+stackoverflow.com,com,refused,13,com,0.0,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+stackoverflow.com,com,mixed,13,com,14.1,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+stackoverflow.com,com,"one left, others silent",12,not broken,16.3,more than 15 seconds,SERVFAIL,com,silent,False
+stackoverflow.com,com,"one left, others mixed",12,not broken,10.4,,NOERROR,not broken,,True
+stackoverflow.com,stackoverflow.com,silent,6,stackoverflow.com,16.4,more than 15 seconds,SERVFAIL,stackoverflow.com,silent,True
+stackoverflow.com,stackoverflow.com,refused,6,stackoverflow.com,0.3,no server of zone stackoverflow.com could answer for stackoverflow.com,SERVFAIL,stackoverflow.com,refused,True
+stackoverflow.com,stackoverflow.com,mixed,6,stackoverflow.com,12.3,no server of zone stackoverflow.com could answer for stackoverflow.com,SERVFAIL,stackoverflow.com,silent,True
+stackoverflow.com,stackoverflow.com,"one left, others silent",5,not broken,8.3,,NOERROR,not broken,,True
+stackoverflow.com,stackoverflow.com,"one left, others mixed",5,not broken,0.2,,NOERROR,not broken,,True
+www.gov.uk,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+www.gov.uk,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.gov.uk,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.gov.uk,.,"one left, others silent",12,not broken,16.3,more than 15 seconds,SERVFAIL,service.gov.uk,noaddress,False
+www.gov.uk,.,"one left, others mixed",12,not broken,16.8,more than 15 seconds,SERVFAIL,govuk.service.gov.uk,noaddress,False
+www.gov.uk,uk,silent,8,uk,16.1,more than 15 seconds,SERVFAIL,uk,silent,True
+www.gov.uk,uk,refused,8,uk,0.1,no server of zone uk could answer for www.gov.uk,SERVFAIL,uk,refused,True
+www.gov.uk,uk,mixed,8,uk,16.0,no server of zone uk could answer for www.gov.uk,SERVFAIL,uk,silent,True
+www.gov.uk,uk,"one left, others silent",7,not broken,16.1,more than 15 seconds,SERVFAIL,unknown,,False
+www.gov.uk,uk,"one left, others mixed",7,not broken,16.2,more than 15 seconds,SERVFAIL,unknown,,False
+www.gov.uk,com,silent,13,com or net,16.6,more than 15 seconds,SERVFAIL,com,silent,True
+www.gov.uk,com,refused,13,com or net,0.8,more than 64 queries,SERVFAIL,com,refused,True
+www.gov.uk,com,mixed,13,com or net,16.7,more than 15 seconds,SERVFAIL,com,silent,True
+www.gov.uk,com,"one left, others silent",12,not broken,16.5,more than 15 seconds,SERVFAIL,com,silent,False
+www.gov.uk,com,"one left, others mixed",12,not broken,15.3,more than 15 seconds,SERVFAIL,net,silent,False
+www.gov.uk,awsdns-14.com,silent,4,awsdns-14.com,17.0,more than 15 seconds,SERVFAIL,awsdns-14.com,silent,True
+www.gov.uk,awsdns-14.com,refused,4,not broken,1.5,,NOERROR,not broken,,True
+www.gov.uk,awsdns-14.com,mixed,4,not broken,1.8,,NOERROR,not broken,,True
+www.gov.uk,awsdns-14.com,"one left, others silent",3,not broken,1.4,,NOERROR,not broken,,True
+www.gov.uk,awsdns-14.com,"one left, others mixed",3,not broken,1.1,,NOERROR,not broken,,True
+www.gov.uk,service.gov.uk,silent,8,service.gov.uk,16.0,more than 15 seconds,SERVFAIL,service.gov.uk,silent,True
+www.gov.uk,service.gov.uk,refused,8,service.gov.uk,1.9,no server of zone service.gov.uk could answer for www-cdn.production.govuk.service.gov.uk,SERVFAIL,service.gov.uk,refused,True
+www.gov.uk,service.gov.uk,mixed,8,service.gov.uk,16.6,more than 15 seconds,SERVFAIL,service.gov.uk,silent,True
+www.gov.uk,service.gov.uk,"one left, others silent",7,not broken,8.0,,NOERROR,not broken,,True
+www.gov.uk,service.gov.uk,"one left, others mixed",7,not broken,6.3,,NOERROR,not broken,,True
+www.gov.uk,org,silent,6,not broken,1.8,,NOERROR,not broken,,True
+www.gov.uk,org,refused,6,not broken,1.6,,NOERROR,not broken,,True
+www.gov.uk,org,mixed,6,not broken,1.6,,NOERROR,not broken,,True
+www.gov.uk,org,"one left, others silent",5,not broken,0.8,,NOERROR,not broken,,True
+www.gov.uk,org,"one left, others mixed",5,not broken,3.2,,NOERROR,not broken,,True
+www.gov.uk,awsdns-49.org,silent,4,not broken,2.1,,NOERROR,not broken,,True
+www.gov.uk,awsdns-49.org,refused,4,not broken,1.6,,NOERROR,not broken,,True
+www.gov.uk,awsdns-49.org,mixed,4,not broken,1.6,,NOERROR,not broken,,True
+www.gov.uk,awsdns-49.org,"one left, others silent",3,not broken,1.3,,NOERROR,not broken,,True
+www.gov.uk,awsdns-49.org,"one left, others mixed",3,not broken,1.9,,NOERROR,not broken,,True
+www.gov.uk,govuk.service.gov.uk,silent,7,govuk.service.gov.uk,16.0,more than 15 seconds,SERVFAIL,govuk.service.gov.uk,silent,True
+www.gov.uk,govuk.service.gov.uk,refused,7,govuk.service.gov.uk,1.4,no server of zone govuk.service.gov.uk could answer for www-cdn.production.govuk.service.gov.uk,SERVFAIL,govuk.service.gov.uk,refused,True
+www.gov.uk,govuk.service.gov.uk,mixed,7,govuk.service.gov.uk,15.7,more than 15 seconds,SERVFAIL,govuk.service.gov.uk,silent,True
+www.gov.uk,govuk.service.gov.uk,"one left, others silent",6,not broken,5.9,,NOERROR,not broken,,True
+www.gov.uk,govuk.service.gov.uk,"one left, others mixed",6,not broken,5.8,,NOERROR,not broken,,True
+www.gov.uk,net,silent,13,com or net,15.1,more than 15 seconds,SERVFAIL,com,silent,True
+www.gov.uk,net,refused,13,com or net,1.3,more than 64 queries,SERVFAIL,com,refused,True
+www.gov.uk,net,mixed,13,com or net,16.7,more than 15 seconds,SERVFAIL,com,silent,True
+www.gov.uk,net,"one left, others silent",12,not broken,16.6,more than 15 seconds,SERVFAIL,govuk.service.gov.uk,noaddress,False
+www.gov.uk,net,"one left, others mixed",12,not broken,15.1,more than 15 seconds,SERVFAIL,govuk.service.gov.uk,noaddress,False
+www.gov.uk,fastly.net,silent,4,fastly.net,15.5,more than 15 seconds,SERVFAIL,fastly.net,silent,True
+www.gov.uk,fastly.net,refused,4,fastly.net,1.4,no server of zone fastly.net could answer for www-gov-uk.map.fastly.net,SERVFAIL,fastly.net,refused,True
+www.gov.uk,fastly.net,mixed,4,fastly.net,9.4,no server of zone fastly.net could answer for www-gov-uk.map.fastly.net,SERVFAIL,fastly.net,silent,True
+www.gov.uk,fastly.net,"one left, others silent",3,not broken,1.3,,NOERROR,not broken,,True
+www.gov.uk,fastly.net,"one left, others mixed",3,not broken,1.6,,NOERROR,not broken,,True
+mit.edu,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+mit.edu,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+mit.edu,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+mit.edu,.,"one left, others silent",12,not broken,16.3,more than 15 seconds,SERVFAIL,mit.edu,noaddress,False
+mit.edu,.,"one left, others mixed",12,not broken,16.3,more than 15 seconds,SERVFAIL,mit.edu,noaddress,False
+mit.edu,edu,silent,13,edu or net,16.1,more than 15 seconds,SERVFAIL,edu,silent,True
+mit.edu,edu,refused,13,edu or net,0.1,gave up on zone edu after 13 tries,SERVFAIL,edu,refused,True
+mit.edu,edu,mixed,13,edu or net,14.1,gave up on zone edu after 13 tries,SERVFAIL,edu,silent,True
+mit.edu,edu,"one left, others silent",12,not broken,16.1,more than 15 seconds,SERVFAIL,edu,silent,False
+mit.edu,edu,"one left, others mixed",12,not broken,12.8,,NOERROR,not broken,,True
+mit.edu,net,silent,13,edu or net,16.0,more than 15 seconds,SERVFAIL,edu,silent,True
+mit.edu,net,refused,13,edu or net,0.1,gave up on zone edu after 13 tries,SERVFAIL,edu,refused,True
+mit.edu,net,mixed,13,edu or net,14.3,gave up on zone edu after 13 tries,SERVFAIL,edu,silent,True
+mit.edu,net,"one left, others silent",12,not broken,12.8,,NOERROR,not broken,,True
+mit.edu,net,"one left, others mixed",12,not broken,10.9,,NOERROR,not broken,,True
+mit.edu,akam.net,silent,8,akam.net,16.3,more than 15 seconds,SERVFAIL,akam.net,silent,True
+mit.edu,akam.net,refused,8,akam.net,0.6,more than 64 queries,SERVFAIL,akam.net,refused,True
+mit.edu,akam.net,mixed,8,akam.net,16.7,more than 15 seconds,SERVFAIL,akam.net,silent,True
+mit.edu,akam.net,"one left, others silent",7,not broken,14.8,,NOERROR,not broken,,True
+mit.edu,akam.net,"one left, others mixed",7,not broken,6.5,,NOERROR,not broken,,True
+mit.edu,mit.edu,silent,8,mit.edu,16.7,more than 15 seconds,SERVFAIL,mit.edu,silent,True
+mit.edu,mit.edu,refused,8,mit.edu,0.9,no server of zone mit.edu could answer for mit.edu,SERVFAIL,mit.edu,refused,True
+mit.edu,mit.edu,mixed,8,mit.edu,16.9,no server of zone mit.edu could answer for mit.edu,SERVFAIL,mit.edu,silent,True
+mit.edu,mit.edu,"one left, others silent",7,not broken,0.6,,NOERROR,not broken,,True
+mit.edu,mit.edu,"one left, others mixed",7,not broken,0.9,,NOERROR,not broken,,True
+www.nytimes.com,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+www.nytimes.com,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.nytimes.com,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.nytimes.com,.,"one left, others silent",12,not broken,16.0,more than 15 seconds,SERVFAIL,.,network,False
+www.nytimes.com,.,"one left, others mixed",12,not broken,5.2,,NOERROR,not broken,,True
+www.nytimes.com,com,silent,13,com or net,16.2,more than 15 seconds,SERVFAIL,com,silent,True
+www.nytimes.com,com,refused,13,com or net,0.0,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+www.nytimes.com,com,mixed,13,com or net,14.2,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+www.nytimes.com,com,"one left, others silent",12,not broken,16.3,more than 15 seconds,SERVFAIL,net,silent,False
+www.nytimes.com,com,"one left, others mixed",12,not broken,16.8,more than 15 seconds,SERVFAIL,unknown,,False
+www.nytimes.com,nytimes.com,silent,8,nytimes.com or nyt.net,15.5,more than 15 seconds,SERVFAIL,nytimes.com,silent,True
+www.nytimes.com,nytimes.com,refused,8,nytimes.com or nyt.net,2.1,no server of zone nytimes.com could answer for www.nytimes.com,SERVFAIL,nytimes.com,refused,True
+www.nytimes.com,nytimes.com,mixed,8,nytimes.com or nyt.net,15.4,more than 15 seconds,SERVFAIL,nytimes.com,silent,True
+www.nytimes.com,nytimes.com,"one left, others silent",7,not broken,15.4,more than 15 seconds,SERVFAIL,nyt.net,silent,False
+www.nytimes.com,nytimes.com,"one left, others mixed",7,not broken,14.3,,NOERROR,not broken,,True
+www.nytimes.com,net,silent,13,com or net,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+www.nytimes.com,net,refused,13,com or net,0.1,gave up on zone com after 13 tries,SERVFAIL,com,refused,True
+www.nytimes.com,net,mixed,13,com or net,14.2,gave up on zone com after 13 tries,SERVFAIL,com,silent,True
+www.nytimes.com,net,"one left, others silent",12,not broken,16.1,more than 15 seconds,SERVFAIL,com,silent,False
+www.nytimes.com,net,"one left, others mixed",12,not broken,16.6,more than 15 seconds,SERVFAIL,net,silent,False
+www.nytimes.com,nyt.net,silent,8,nytimes.com or nyt.net,16.0,more than 15 seconds,SERVFAIL,nytimes.com,silent,True
+www.nytimes.com,nyt.net,refused,8,nytimes.com or nyt.net,2.2,no server of zone nytimes.com could answer for www.nytimes.com,SERVFAIL,nytimes.com,refused,True
+www.nytimes.com,nyt.net,mixed,8,nytimes.com or nyt.net,15.6,more than 15 seconds,SERVFAIL,nytimes.com,silent,True
+www.nytimes.com,nyt.net,"one left, others silent",7,not broken,16.0,more than 15 seconds,SERVFAIL,nyt.net,silent,False
+www.nytimes.com,nyt.net,"one left, others mixed",7,not broken,10.2,,NOERROR,not broken,,True
+www.nytimes.com,fastly.net,silent,4,fastly.net,15.1,more than 15 seconds,SERVFAIL,fastly.net,silent,True
+www.nytimes.com,fastly.net,refused,4,fastly.net,0.9,no server of zone fastly.net could answer for nytimes.map.fastly.net,SERVFAIL,fastly.net,refused,True
+www.nytimes.com,fastly.net,mixed,4,fastly.net,9.0,no server of zone fastly.net could answer for nytimes.map.fastly.net,SERVFAIL,fastly.net,silent,True
+www.nytimes.com,fastly.net,"one left, others silent",3,not broken,5.1,,NOERROR,not broken,,True
+www.nytimes.com,fastly.net,"one left, others mixed",3,not broken,5.5,,NOERROR,not broken,,True
+www.lemonde.fr,.,silent,13,.,16.0,more than 15 seconds,SERVFAIL,.,network,True
+www.lemonde.fr,.,refused,13,.,0.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.lemonde.fr,.,mixed,13,.,14.0,gave up on zone . after 13 tries,SERVFAIL,.,network,True
+www.lemonde.fr,.,"one left, others silent",12,not broken,16.0,more than 15 seconds,SERVFAIL,.,network,False
+www.lemonde.fr,.,"one left, others mixed",12,not broken,16.1,more than 15 seconds,SERVFAIL,lemonde.fr,noaddress,False
+www.lemonde.fr,fr,silent,3,fr,12.0,no server of zone fr could answer for www.lemonde.fr,SERVFAIL,fr,silent,True
+www.lemonde.fr,fr,refused,3,fr,0.1,no server of zone fr could answer for www.lemonde.fr,SERVFAIL,fr,refused,True
+www.lemonde.fr,fr,mixed,3,fr,8.0,no server of zone fr could answer for www.lemonde.fr,SERVFAIL,fr,silent,True
+www.lemonde.fr,fr,"one left, others silent",2,not broken,1.1,,NOERROR,not broken,,True
+www.lemonde.fr,fr,"one left, others mixed",2,not broken,1.3,,NOERROR,not broken,,True
+www.lemonde.fr,com,silent,13,com or net,16.5,more than 15 seconds,SERVFAIL,com,silent,True
+www.lemonde.fr,com,refused,13,com or net,0.3,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,com,refused,True
+www.lemonde.fr,com,mixed,13,com or net,16.3,more than 15 seconds,SERVFAIL,com,silent,True
+www.lemonde.fr,com,"one left, others silent",12,not broken,15.1,more than 15 seconds,SERVFAIL,net,silent,False
+www.lemonde.fr,com,"one left, others mixed",12,not broken,9.2,,NOERROR,not broken,,True
+www.lemonde.fr,googledomains.com,silent,4,googledomains.com,16.4,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,googledomains.com,silent,True
+www.lemonde.fr,googledomains.com,refused,4,googledomains.com,0.4,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,googledomains.com,refused,True
+www.lemonde.fr,googledomains.com,mixed,4,googledomains.com,8.9,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,googledomains.com,silent,True
+www.lemonde.fr,googledomains.com,"one left, others silent",3,not broken,5.2,,NOERROR,not broken,,True
+www.lemonde.fr,googledomains.com,"one left, others mixed",3,not broken,1.3,,NOERROR,not broken,,True
+www.lemonde.fr,lemonde.fr,silent,4,lemonde.fr,16.7,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,lemonde.fr,silent,True
+www.lemonde.fr,lemonde.fr,refused,4,lemonde.fr,0.8,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,lemonde.fr,refused,True
+www.lemonde.fr,lemonde.fr,mixed,4,lemonde.fr,8.8,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,lemonde.fr,silent,True
+www.lemonde.fr,lemonde.fr,"one left, others silent",3,not broken,5.5,,NOERROR,not broken,,True
+www.lemonde.fr,lemonde.fr,"one left, others mixed",3,not broken,1.1,,NOERROR,not broken,,True
+www.lemonde.fr,net,silent,13,com or net,16.1,more than 15 seconds,SERVFAIL,com,silent,True
+www.lemonde.fr,net,refused,13,com or net,0.4,no server of zone lemonde.fr could answer for www.lemonde.fr,SERVFAIL,com,refused,True
+www.lemonde.fr,net,mixed,13,com or net,16.5,more than 15 seconds,SERVFAIL,com,silent,True
+www.lemonde.fr,net,"one left, others silent",12,not broken,16.5,more than 15 seconds,SERVFAIL,com,silent,False
+www.lemonde.fr,net,"one left, others mixed",12,not broken,9.3,,NOERROR,not broken,,True
+www.lemonde.fr,fastly.net,silent,4,fastly.net,15.2,more than 15 seconds,SERVFAIL,fastly.net,silent,True
+www.lemonde.fr,fastly.net,refused,4,fastly.net,1.4,no server of zone fastly.net could answer for lemonde.map.fastly.net,SERVFAIL,fastly.net,refused,True
+www.lemonde.fr,fastly.net,mixed,4,fastly.net,9.0,no server of zone fastly.net could answer for lemonde.map.fastly.net,SERVFAIL,fastly.net,silent,True
+www.lemonde.fr,fastly.net,"one left, others silent",3,not broken,6.9,,NOERROR,not broken,,True
+www.lemonde.fr,fastly.net,"one left, others mixed",3,not broken,5.1,,NOERROR,not broken,,True

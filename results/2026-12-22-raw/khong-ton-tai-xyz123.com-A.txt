@@ -1,0 +1,77 @@
+### resolver
+{
+  "status": "NXDOMAIN",
+  "error": "",
+  "answers": [],
+  "chain": [],
+  "queries": 2,
+  "elapsed_ms": 64.4,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "m.root-servers.net",
+      "server": "202.12.27.33",
+      "name": "khong-ton-tai-xyz123.com",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone com: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 849,
+          "rtt_ms": 6.5,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "com",
+      "ns": "e.gtld-servers.net",
+      "server": "192.12.94.30",
+      "name": "khong-ton-tai-xyz123.com",
+      "type": "A",
+      "kind": "NXDOMAIN",
+      "detail": "khong-ton-tai-xyz123.com không tồn tại",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 126,
+          "rtt_ms": 57.6,
+          "aa": true,
+          "tc": false,
+          "rcode": 3
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 34956
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; Query time: 32 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 126
+
+
+### dig +norecurse @192.12.94.30 khong-ton-tai-xyz123.com
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 59606
+;; flags: qr aa; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; Query time: 60 msec
+;; SERVER: 192.12.94.30#53(192.12.94.30) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 126
+

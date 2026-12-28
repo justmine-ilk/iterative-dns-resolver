@@ -1,0 +1,11 @@
+name,type,verdict,resolver_status,dig_status,resolver_data,dig_data,authoritative_data,authoritative_server,chain,dig_chain,resolver_ttl,dig_ttl,queries,resolver_ms,dig_ms
+hust.edu.vn,A,MATCH,NOERROR,NOERROR,202.191.59.134,202.191.59.134,202.191.59.134,202.191.56.194,,,3600,2794,3,163.3,32
+google.com,A,MATCH-CDN,NOERROR,NOERROR,142.250.198.206,142.250.199.238,142.250.198.206,216.239.38.10,,,300,296,3,173.4,36
+example.com,A,MATCH,NOERROR,NOERROR,104.20.23.154 172.66.147.243,104.20.23.154 172.66.147.243,104.20.23.154 172.66.147.243,172.64.32.162,,,300 300,17 17,3,170.3,32
+vnexpress.net,A,MATCH,NOERROR,NOERROR,111.65.250.2,111.65.250.2,111.65.250.2,111.65.252.252,,,7200,9892,6,189.9,28
+www.wikipedia.org,A,MATCH,NOERROR,NOERROR,103.102.166.224,103.102.166.224,103.102.166.224,208.80.153.231,dyna.wikimedia.org.,dyna.wikimedia.org.,86400 180,86307 87,5,746.3,44
+www.microsoft.com,A,MATCH-CDN,NOERROR,NOERROR,184.85.120.83,23.15.142.75,184.85.120.83,113.171.230.128,www.microsoft.com-c-3.edgekey.net. e13678.dscb.akamaiedge.net.,www.microsoft.com-c-3.edgekey.net. e13678.dscb.akamaiedge.net.,3600 900 20,3591 891 11,9,548.0,32
+www.bbc.co.uk,A,MATCH-CDN,NOERROR,NOERROR,146.75.44.81,151.101.0.81 151.101.128.81 151.101.192.81 151.101.64.81,146.75.44.81,23.235.36.32,www.bbc.co.uk.pri.bbc.co.uk. bbc.map.fastly.net.,www.bbc.co.uk.pri.bbc.co.uk. bbc.map.fastly.net.,28800 300 60,27873 285 45 45 45 45,7,512.1,32
+khong-ton-tai-xyz123.com,A,MATCH,NXDOMAIN,NXDOMAIN,,,,192.12.94.30,,,,,2,64.4,32
+hust.edu.vn,MX,MATCH,NOERROR,NOERROR,0 hust-edu-vn.mail.protection.outlook.com.,0 hust-edu-vn.mail.protection.outlook.com.,0 hust-edu-vn.mail.protection.outlook.com.,202.191.56.194,,,3600,3600,3,261.3,72
+hust.edu.vn,AAAA,MATCH,NODATA,NOERROR,,,,202.191.56.194,,,,,3,98.5,52

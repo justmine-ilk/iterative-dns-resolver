@@ -1,0 +1,171 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "vnexpress.net",
+      "type": "A",
+      "ttl": 7200,
+      "data": "111.65.250.2"
+    }
+  ],
+  "chain": [],
+  "queries": 6,
+  "elapsed_ms": 189.9,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "g.root-servers.net",
+      "server": "192.112.36.4",
+      "name": "vnexpress.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone net: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 835,
+          "rtt_ms": 76.8,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "net",
+      "ns": "l.gtld-servers.net",
+      "server": "192.41.162.30",
+      "name": "vnexpress.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone vnexpress.net: 2 NS, 0 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 90,
+          "rtt_ms": 64.8,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 1,
+      "zone": "",
+      "ns": "k.root-servers.net",
+      "server": "193.0.14.129",
+      "name": "ns1.fptonline.vn",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone vn: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 537,
+          "rtt_ms": 6.3,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 1,
+      "zone": "vn",
+      "ns": "h.dns-servers.vn",
+      "server": "202.47.142.105",
+      "name": "ns1.fptonline.vn",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone fptonline.vn: 2 NS, 2 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 109,
+          "rtt_ms": 29.1,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 1,
+      "zone": "fptonline.vn",
+      "ns": "ns1.fptonline.vn",
+      "server": "111.65.252.252",
+      "name": "ns1.fptonline.vn",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho ns1.fptonline.vn",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 109,
+          "rtt_ms": 5.8,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "vnexpress.net",
+      "ns": "ns1.fptonline.vn",
+      "server": "111.65.252.252",
+      "name": "vnexpress.net",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho vnexpress.net",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 106,
+          "rtt_ms": 6.5,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 38422
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+vnexpress.net.		9892	IN	A	111.65.250.2
+
+;; Query time: 28 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 58
+
+
+### dig +norecurse @111.65.252.252 vnexpress.net
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 17808
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: b832288d38739ddb010000006b2a9f83230afb60f51c4478 (good)
+;; ANSWER SECTION:
+vnexpress.net.		7200	IN	A	111.65.250.2
+
+;; Query time: 8 msec
+;; SERVER: 111.65.252.252#53(111.65.252.252) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 134
+

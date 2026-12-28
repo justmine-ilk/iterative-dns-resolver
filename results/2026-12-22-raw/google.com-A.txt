@@ -1,0 +1,110 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "google.com",
+      "type": "A",
+      "ttl": 300,
+      "data": "142.250.198.206"
+    }
+  ],
+  "chain": [],
+  "queries": 3,
+  "elapsed_ms": 173.4,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "c.root-servers.net",
+      "server": "192.33.4.12",
+      "name": "google.com",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone com: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 835,
+          "rtt_ms": 67.7,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "com",
+      "ns": "c.gtld-servers.net",
+      "server": "192.26.92.30",
+      "name": "google.com",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone google.com: 4 NS, 4 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 287,
+          "rtt_ms": 68.3,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "google.com",
+      "ns": "ns4.google.com",
+      "server": "216.239.38.10",
+      "name": "google.com",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho google.com",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 55,
+          "rtt_ms": 37.0,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 18441
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+google.com.		296	IN	A	142.250.199.238
+
+;; Query time: 36 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 55
+
+
+### dig +norecurse @216.239.38.10 google.com
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 59360
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 512
+;; ANSWER SECTION:
+google.com.		300	IN	A	142.250.198.206
+
+;; Query time: 44 msec
+;; SERVER: 216.239.38.10#53(216.239.38.10) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 55
+

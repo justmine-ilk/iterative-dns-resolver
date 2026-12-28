@@ -1,0 +1,245 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "e13678.dscb.akamaiedge.net",
+      "type": "A",
+      "ttl": 20,
+      "data": "184.85.120.83"
+    }
+  ],
+  "chain": [
+    {
+      "name": "www.microsoft.com",
+      "type": "CNAME",
+      "ttl": 3600,
+      "data": "www.microsoft.com-c-3.edgekey.net."
+    },
+    {
+      "name": "www.microsoft.com-c-3.edgekey.net",
+      "type": "CNAME",
+      "ttl": 900,
+      "data": "e13678.dscb.akamaiedge.net."
+    }
+  ],
+  "queries": 9,
+  "elapsed_ms": 548.0,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "b.root-servers.net",
+      "server": "170.247.170.2",
+      "name": "www.microsoft.com",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone com: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 842,
+          "rtt_ms": 70.8,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "com",
+      "ns": "i.gtld-servers.net",
+      "server": "192.43.172.30",
+      "name": "www.microsoft.com",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone microsoft.com: 4 NS, 1 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 196,
+          "rtt_ms": 64.4,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "microsoft.com",
+      "ns": "ns1-39.azure-dns.com",
+      "server": "150.171.10.39",
+      "name": "www.microsoft.com",
+      "type": "A",
+      "kind": "CNAME",
+      "detail": "www.microsoft.com là CNAME của www.microsoft.com-c-3.edgekey.net; tìm tiếp tên mới",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 93,
+          "rtt_ms": 52.7,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "b.root-servers.net",
+      "server": "170.247.170.2",
+      "name": "www.microsoft.com-c-3.edgekey.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone net: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 855,
+          "rtt_ms": 59.2,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "net",
+      "ns": "m.gtld-servers.net",
+      "server": "192.55.83.30",
+      "name": "www.microsoft.com-c-3.edgekey.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone edgekey.net: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 584,
+          "rtt_ms": 66.8,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "edgekey.net",
+      "ns": "a10-66.akam.net",
+      "server": "96.7.50.66",
+      "name": "www.microsoft.com-c-3.edgekey.net",
+      "type": "A",
+      "kind": "CNAME",
+      "detail": "www.microsoft.com-c-3.edgekey.net là CNAME của e13678.dscb.akamaiedge.net; tìm tiếp tên mới",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 99,
+          "rtt_ms": 67.8,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "net",
+      "ns": "m.gtld-servers.net",
+      "server": "192.55.83.30",
+      "name": "e13678.dscb.akamaiedge.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone akamaiedge.net: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 374,
+          "rtt_ms": 82.3,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "akamaiedge.net",
+      "ns": "a12-192.akamaiedge.net",
+      "server": "184.26.160.192",
+      "name": "e13678.dscb.akamaiedge.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone dscb.akamaiedge.net: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 379,
+          "rtt_ms": 33.0,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "dscb.akamaiedge.net",
+      "ns": "n1dscb.akamaiedge.net",
+      "server": "113.171.230.128",
+      "name": "e13678.dscb.akamaiedge.net",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho e13678.dscb.akamaiedge.net",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 71,
+          "rtt_ms": 49.4,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 57771
+;; flags: qr rd ra; QUERY: 1, ANSWER: 3, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+www.microsoft.com.	3591	IN	CNAME	www.microsoft.com-c-3.edgekey.net.
+www.microsoft.com-c-3.edgekey.net. 891 IN CNAME	e13678.dscb.akamaiedge.net.
+e13678.dscb.akamaiedge.net. 11	IN	A	23.15.142.75
+
+;; Query time: 32 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 146
+
+
+### dig +norecurse @113.171.230.128 e13678.dscb.akamaiedge.net
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 11822
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; ANSWER SECTION:
+e13678.dscb.akamaiedge.net. 20	IN	A	184.85.120.83
+
+;; Query time: 56 msec
+;; SERVER: 113.171.230.128#53(113.171.230.128) (UDP)
+;; WHEN: Tue Dec 22 16:04:20 UTC 2026
+;; MSG SIZE  rcvd: 71
+

@@ -1,0 +1,159 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "dyna.wikimedia.org",
+      "type": "A",
+      "ttl": 180,
+      "data": "103.102.166.224"
+    }
+  ],
+  "chain": [
+    {
+      "name": "www.wikipedia.org",
+      "type": "CNAME",
+      "ttl": 86400,
+      "data": "dyna.wikimedia.org."
+    }
+  ],
+  "queries": 5,
+  "elapsed_ms": 746.3,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "h.root-servers.net",
+      "server": "198.97.190.53",
+      "name": "www.wikipedia.org",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone org: 6 NS, 6 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 431,
+          "rtt_ms": 34.5,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "org",
+      "ns": "v0n1.pir-ns.org",
+      "server": "199.19.54.1",
+      "name": "www.wikipedia.org",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone wikipedia.org: 3 NS, 3 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 242,
+          "rtt_ms": 191.9,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "wikipedia.org",
+      "ns": "ns0.wikimedia.org",
+      "server": "208.80.154.238",
+      "name": "www.wikipedia.org",
+      "type": "A",
+      "kind": "CNAME",
+      "detail": "www.wikipedia.org là CNAME của dyna.wikimedia.org; tìm tiếp tên mới",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 75,
+          "rtt_ms": 241.2,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "org",
+      "ns": "v2n0.pir-ns.org",
+      "server": "199.249.112.1",
+      "name": "dyna.wikimedia.org",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone wikimedia.org: 3 NS, 3 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 233,
+          "rtt_ms": 49.5,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "wikimedia.org",
+      "ns": "ns1.wikimedia.org",
+      "server": "208.80.153.231",
+      "name": "dyna.wikimedia.org",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho dyna.wikimedia.org",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 63,
+          "rtt_ms": 228.6,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 35234
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+www.wikipedia.org.	86307	IN	CNAME	dyna.wikimedia.org.
+dyna.wikimedia.org.	87	IN	A	103.102.166.224
+
+;; Query time: 44 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:20 UTC 2026
+;; MSG SIZE  rcvd: 91
+
+
+### dig +norecurse @208.80.153.231 dyna.wikimedia.org
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 53916
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 4a6523313a9df972c2758e539052cb5a (good)
+;; ANSWER SECTION:
+dyna.wikimedia.org.	180	IN	A	103.102.166.224
+
+;; Query time: 232 msec
+;; SERVER: 208.80.153.231#53(208.80.153.231) (UDP)
+;; WHEN: Tue Dec 22 16:04:20 UTC 2026
+;; MSG SIZE  rcvd: 83
+

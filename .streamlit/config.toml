@@ -1,0 +1,16 @@
+[server]
+address = "127.0.0.1"  # chỉ nghe trên máy mình, máy khác không truy cập được
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"  # lỗi của chương trình in ở cửa sổ dòng lệnh, không in ra trang
+
+[theme]
+base = "light"
+primaryColor = "#1f5673"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf3f7"
+textColor = "#10222f"

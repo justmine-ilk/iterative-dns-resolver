@@ -1,0 +1,838 @@
+{
+ "captured": "2026-12-22",
+ "packets": {
+  "root_truncated": {
+   "query": {
+    "server": "193.0.14.129",
+    "name": "hust.edu.vn",
+    "type": 1,
+    "edns_size": null
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1000"
+    ],
+    "dns.flags": [
+     "0x8200"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "8"
+    ],
+    "dns.count.add_rr": [
+     "15"
+    ],
+    "dns.resp.name": [
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "a.dns-servers.vn",
+     "a.dns-servers.vn",
+     "b.dns-servers.vn",
+     "b.dns-servers.vn",
+     "c.dns-servers.vn",
+     "c.dns-servers.vn",
+     "d.dns-servers.vn",
+     "d.dns-servers.vn",
+     "e.dns-servers.vn",
+     "e.dns-servers.vn",
+     "f.dns-servers.vn",
+     "f.dns-servers.vn",
+     "g.dns-servers.vn",
+     "g.dns-servers.vn",
+     "h.dns-servers.vn"
+    ],
+    "dns.resp.type": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1"
+    ],
+    "dns.resp.ttl": [
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800"
+    ],
+    "dns.a": [
+     "194.0.1.18",
+     "203.119.73.105",
+     "203.119.38.105",
+     "203.119.44.105",
+     "203.119.60.105",
+     "203.119.68.105",
+     "204.61.216.115",
+     "202.47.142.105"
+    ],
+    "dns.aaaa": [
+     "2001:678:4::12",
+     "2001:dc8:1:2::105",
+     "2001:dc8:c000:7::105",
+     "2001:dc8:8000:2::105",
+     "2001:dc8:1000:2::105",
+     "2001:dc8:d000:2::105",
+     "2001:500:14:6115:ad::1"
+    ],
+    "dns.ns": [
+     "a.dns-servers.vn",
+     "b.dns-servers.vn",
+     "c.dns-servers.vn",
+     "d.dns-servers.vn",
+     "e.dns-servers.vn",
+     "f.dns-servers.vn",
+     "g.dns-servers.vn",
+     "h.dns-servers.vn"
+    ],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "root_referral": {
+   "query": {
+    "server": "193.0.14.129",
+    "name": "hust.edu.vn",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1001"
+    ],
+    "dns.flags": [
+     "0x8000"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "8"
+    ],
+    "dns.count.add_rr": [
+     "17"
+    ],
+    "dns.resp.name": [
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "vn",
+     "a.dns-servers.vn",
+     "a.dns-servers.vn",
+     "b.dns-servers.vn",
+     "b.dns-servers.vn",
+     "c.dns-servers.vn",
+     "c.dns-servers.vn",
+     "d.dns-servers.vn",
+     "d.dns-servers.vn",
+     "e.dns-servers.vn",
+     "e.dns-servers.vn",
+     "f.dns-servers.vn",
+     "f.dns-servers.vn",
+     "g.dns-servers.vn",
+     "g.dns-servers.vn",
+     "h.dns-servers.vn",
+     "h.dns-servers.vn",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "1",
+     "28",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800",
+     "172800"
+    ],
+    "dns.a": [
+     "194.0.1.18",
+     "203.119.73.105",
+     "203.119.38.105",
+     "203.119.44.105",
+     "203.119.60.105",
+     "203.119.68.105",
+     "204.61.216.115",
+     "202.47.142.105"
+    ],
+    "dns.aaaa": [
+     "2001:678:4::12",
+     "2001:dc8:1:2::105",
+     "2001:dc8:c000:7::105",
+     "2001:dc8:8000:2::105",
+     "2001:dc8:1000:2::105",
+     "2001:dc8:d000:2::105",
+     "2001:500:14:6115:ad::1",
+     "2001:dc8:6000::105"
+    ],
+    "dns.ns": [
+     "a.dns-servers.vn",
+     "b.dns-servers.vn",
+     "c.dns-servers.vn",
+     "d.dns-servers.vn",
+     "e.dns-servers.vn",
+     "f.dns-servers.vn",
+     "g.dns-servers.vn",
+     "h.dns-servers.vn"
+    ],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "vn_referral": {
+   "query": {
+    "server": "203.119.38.105",
+    "name": "hust.edu.vn",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1002"
+    ],
+    "dns.flags": [
+     "0x8000"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "2"
+    ],
+    "dns.count.add_rr": [
+     "3"
+    ],
+    "dns.resp.name": [
+     "hust.edu.vn",
+     "hust.edu.vn",
+     "dns.hust.edu.vn",
+     "dns1.hust.edu.vn",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "2",
+     "2",
+     "1",
+     "1",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "43200",
+     "43200",
+     "43200",
+     "43200"
+    ],
+    "dns.a": [
+     "202.191.57.194",
+     "202.191.56.194"
+    ],
+    "dns.aaaa": [],
+    "dns.ns": [
+     "dns1.hust.edu.vn",
+     "dns.hust.edu.vn"
+    ],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "hust_a": {
+   "query": {
+    "server": "202.191.57.194",
+    "name": "hust.edu.vn",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1003"
+    ],
+    "dns.flags": [
+     "0x8400"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "1"
+    ],
+    "dns.count.auth_rr": [
+     "0"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "hust.edu.vn",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "1",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "3600"
+    ],
+    "dns.a": [
+     "202.191.59.134"
+    ],
+    "dns.aaaa": [],
+    "dns.ns": [],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "hust_aaaa_nodata": {
+   "query": {
+    "server": "202.191.57.194",
+    "name": "hust.edu.vn",
+    "type": 28,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1004"
+    ],
+    "dns.flags": [
+     "0x8400"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "28"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "1"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "hust.edu.vn",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "6",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "3600"
+    ],
+    "dns.a": [],
+    "dns.aaaa": [],
+    "dns.ns": [],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [
+     "dns.hust.edu.vn"
+    ],
+    "dns.soa.rname": [
+     "hostmaster.hust.edu.vn"
+    ],
+    "dns.soa.serial_number": [
+     "2026122201"
+    ],
+    "dns.soa.refresh_interval": [
+     "3600"
+    ],
+    "dns.soa.retry_interval": [
+     "900"
+    ],
+    "dns.soa.expire_limit": [
+     "1209600"
+    ],
+    "dns.soa.minimum_ttl": [
+     "3600"
+    ]
+   }
+  },
+  "hust_mx": {
+   "query": {
+    "server": "202.191.57.194",
+    "name": "hust.edu.vn",
+    "type": 15,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1005"
+    ],
+    "dns.flags": [
+     "0x8400"
+    ],
+    "dns.qry.name": [
+     "hust.edu.vn"
+    ],
+    "dns.qry.type": [
+     "15"
+    ],
+    "dns.count.answers": [
+     "1"
+    ],
+    "dns.count.auth_rr": [
+     "0"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "hust.edu.vn",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "15",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "3600"
+    ],
+    "dns.a": [],
+    "dns.aaaa": [],
+    "dns.ns": [],
+    "dns.cname": [],
+    "dns.mx.preference": [
+     "0"
+    ],
+    "dns.mx.mail_exchange": [
+     "hust-edu-vn.mail.protection.outlook.com"
+    ],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "net_glueless": {
+   "query": {
+    "server": "192.55.83.30",
+    "name": "vnexpress.net",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1006"
+    ],
+    "dns.flags": [
+     "0x8000"
+    ],
+    "dns.qry.name": [
+     "vnexpress.net"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "2"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "vnexpress.net",
+     "vnexpress.net",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "2",
+     "2",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "172800",
+     "172800"
+    ],
+    "dns.a": [],
+    "dns.aaaa": [],
+    "dns.ns": [
+     "ns1.fptonline.vn",
+     "ns2.fptonline.vn"
+    ],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "wikipedia_cname": {
+   "query": {
+    "server": "198.35.27.27",
+    "name": "www.wikipedia.org",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1007"
+    ],
+    "dns.flags": [
+     "0x8400"
+    ],
+    "dns.qry.name": [
+     "www.wikipedia.org"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "1"
+    ],
+    "dns.count.auth_rr": [
+     "0"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "www.wikipedia.org",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "5",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "86400"
+    ],
+    "dns.a": [],
+    "dns.aaaa": [],
+    "dns.ns": [],
+    "dns.cname": [
+     "dyna.wikimedia.org"
+    ],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "github_cname_a": {
+   "query": {
+    "server": "205.251.193.165",
+    "name": "www.github.com",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1008"
+    ],
+    "dns.flags": [
+     "0x8400"
+    ],
+    "dns.qry.name": [
+     "www.github.com"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "2"
+    ],
+    "dns.count.auth_rr": [
+     "8"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "www.github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "github.com",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "5",
+     "1",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "2",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "3600",
+     "60",
+     "900",
+     "900",
+     "900",
+     "900",
+     "900",
+     "900",
+     "900",
+     "900"
+    ],
+    "dns.a": [
+     "20.6.7.17"
+    ],
+    "dns.aaaa": [],
+    "dns.ns": [
+     "dns1.p08.nsone.net",
+     "dns2.p08.nsone.net",
+     "dns3.p08.nsone.net",
+     "dns4.p08.nsone.net",
+     "ns-1283.awsdns-32.org",
+     "ns-1707.awsdns-21.co.uk",
+     "ns-421.awsdns-52.com",
+     "ns-520.awsdns-01.net"
+    ],
+    "dns.cname": [
+     "github.com"
+    ],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [],
+    "dns.soa.rname": [],
+    "dns.soa.serial_number": [],
+    "dns.soa.refresh_interval": [],
+    "dns.soa.retry_interval": [],
+    "dns.soa.expire_limit": [],
+    "dns.soa.minimum_ttl": []
+   }
+  },
+  "com_nxdomain": {
+   "query": {
+    "server": "192.55.83.30",
+    "name": "khong-ton-tai-xyz123.com",
+    "type": 1,
+    "edns_size": 1232
+   },
+   "tshark": {
+    "dns.id": [
+     "0x1009"
+    ],
+    "dns.flags": [
+     "0x8403"
+    ],
+    "dns.qry.name": [
+     "khong-ton-tai-xyz123.com"
+    ],
+    "dns.qry.type": [
+     "1"
+    ],
+    "dns.count.answers": [
+     "0"
+    ],
+    "dns.count.auth_rr": [
+     "1"
+    ],
+    "dns.count.add_rr": [
+     "1"
+    ],
+    "dns.resp.name": [
+     "com",
+     "<Root>"
+    ],
+    "dns.resp.type": [
+     "6",
+     "41"
+    ],
+    "dns.resp.ttl": [
+     "900"
+    ],
+    "dns.a": [],
+    "dns.aaaa": [],
+    "dns.ns": [],
+    "dns.cname": [],
+    "dns.mx.preference": [],
+    "dns.mx.mail_exchange": [],
+    "dns.soa.mname": [
+     "a.gtld-servers.net"
+    ],
+    "dns.soa.rname": [
+     "nstld.verisign-grs.com"
+    ],
+    "dns.soa.serial_number": [
+     "1797935224"
+    ],
+    "dns.soa.refresh_interval": [
+     "1800"
+    ],
+    "dns.soa.retry_interval": [
+     "900"
+    ],
+    "dns.soa.expire_limit": [
+     "604800"
+    ],
+    "dns.soa.minimum_ttl": [
+     "900"
+    ]
+   }
+  }
+ }
+}

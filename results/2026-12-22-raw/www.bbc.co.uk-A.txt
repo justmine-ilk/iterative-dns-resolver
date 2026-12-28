@@ -1,0 +1,208 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "bbc.map.fastly.net",
+      "type": "A",
+      "ttl": 60,
+      "data": "146.75.44.81"
+    }
+  ],
+  "chain": [
+    {
+      "name": "www.bbc.co.uk",
+      "type": "CNAME",
+      "ttl": 28800,
+      "data": "www.bbc.co.uk.pri.bbc.co.uk."
+    },
+    {
+      "name": "www.bbc.co.uk.pri.bbc.co.uk",
+      "type": "CNAME",
+      "ttl": 300,
+      "data": "bbc.map.fastly.net."
+    }
+  ],
+  "queries": 7,
+  "elapsed_ms": 512.1,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "i.root-servers.net",
+      "server": "192.36.148.17",
+      "name": "www.bbc.co.uk",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone uk: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 546,
+          "rtt_ms": 203.3,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "uk",
+      "ns": "nsb.nic.uk",
+      "server": "156.154.101.3",
+      "name": "www.bbc.co.uk",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone bbc.co.uk: 8 NS, 4 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 381,
+          "rtt_ms": 50.4,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "bbc.co.uk",
+      "ns": "dns1.bbc.co.uk",
+      "server": "198.51.45.9",
+      "name": "www.bbc.co.uk",
+      "type": "A",
+      "kind": "CNAME",
+      "detail": "www.bbc.co.uk là CNAME của www.bbc.co.uk.pri.bbc.co.uk; tìm tiếp tên mới",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 74,
+          "rtt_ms": 29.4,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "bbc.co.uk",
+      "ns": "dns1.bbc.co.uk",
+      "server": "198.51.45.9",
+      "name": "www.bbc.co.uk.pri.bbc.co.uk",
+      "type": "A",
+      "kind": "CNAME",
+      "detail": "www.bbc.co.uk.pri.bbc.co.uk là CNAME của bbc.map.fastly.net; tìm tiếp tên mới",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 115,
+          "rtt_ms": 26.3,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "d.root-servers.net",
+      "server": "199.7.91.13",
+      "name": "bbc.map.fastly.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone net: 13 NS, 13 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 840,
+          "rtt_ms": 69.1,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "net",
+      "ns": "a.gtld-servers.net",
+      "server": "192.5.6.30",
+      "name": "bbc.map.fastly.net",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone fastly.net: 4 NS, 4 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 295,
+          "rtt_ms": 83.0,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "fastly.net",
+      "ns": "ns3.fastly.net",
+      "server": "23.235.36.32",
+      "name": "bbc.map.fastly.net",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho bbc.map.fastly.net",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 135,
+          "rtt_ms": 49.6,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 43708
+;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+www.bbc.co.uk.		27873	IN	CNAME	www.bbc.co.uk.pri.bbc.co.uk.
+www.bbc.co.uk.pri.bbc.co.uk. 285 IN	CNAME	bbc.map.fastly.net.
+bbc.map.fastly.net.	45	IN	A	151.101.64.81
+bbc.map.fastly.net.	45	IN	A	151.101.128.81
+bbc.map.fastly.net.	45	IN	A	151.101.192.81
+bbc.map.fastly.net.	45	IN	A	151.101.0.81
+
+;; Query time: 32 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 170
+
+
+### dig +norecurse @23.235.36.32 bbc.map.fastly.net
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26666
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 4, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+bbc.map.fastly.net.	60	IN	A	146.75.44.81
+
+;; Query time: 52 msec
+;; SERVER: 23.235.36.32#53(23.235.36.32) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 135
+

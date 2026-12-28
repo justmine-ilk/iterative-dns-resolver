@@ -1,0 +1,16 @@
+fault,expected,found,correct
+the computer's DNS does not answer,Broken at the DNS server your computer uses.,Broken at the DNS server your computer uses.,True
+the computer's DNS does not answer,Broken at the DNS server your computer uses.,Broken at the DNS server your computer uses.,True
+the computer's DNS does not answer,Broken at the DNS server your computer uses.,Broken at the DNS server your computer uses.,True
+hosts file points to 127.0.0.1,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+hosts file points to 127.0.0.1,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+hosts file points to 127.0.0.1,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+"old address, nobody answers there",Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+"old address, nobody answers there",Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+"old address, nobody answers there",Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+address of another server,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+address of another server,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+address of another server,Your computer's DNS gives a wrong address.,Your computer's DNS gives a wrong address.,True
+network unplugged,Your computer has no Internet.,Your computer has no Internet.,True
+network unplugged,Your computer has no Internet.,Your computer has no Internet.,True
+network unplugged,Your computer has no Internet.,Your computer has no Internet.,True

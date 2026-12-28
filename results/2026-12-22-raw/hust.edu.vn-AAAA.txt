@@ -1,0 +1,97 @@
+### resolver
+{
+  "status": "NODATA",
+  "error": "",
+  "answers": [],
+  "chain": [],
+  "queries": 3,
+  "elapsed_ms": 98.5,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "f.root-servers.net",
+      "server": "192.5.5.241",
+      "name": "hust.edu.vn",
+      "type": "AAAA",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone vn: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 532,
+          "rtt_ms": 26.9,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "vn",
+      "ns": "e.dns-servers.vn",
+      "server": "203.119.60.105",
+      "name": "hust.edu.vn",
+      "type": "AAAA",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone hust.edu.vn: 2 NS, 2 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 109,
+          "rtt_ms": 6.9,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "hust.edu.vn",
+      "ns": "dns1.hust.edu.vn",
+      "server": "202.191.56.194",
+      "name": "hust.edu.vn",
+      "type": "AAAA",
+      "kind": "NODATA",
+      "detail": "hust.edu.vn tồn tại nhưng không có loại bản ghi này",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 91,
+          "rtt_ms": 64.2,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 61332
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; Query time: 52 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:20 UTC 2026
+;; MSG SIZE  rcvd: 91
+
+
+### dig +norecurse @202.191.56.194 hust.edu.vn
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 40753
+;; flags: qr aa; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; Query time: 76 msec
+;; SERVER: 202.191.56.194#53(202.191.56.194) (UDP)
+;; WHEN: Tue Dec 22 16:04:20 UTC 2026
+;; MSG SIZE  rcvd: 91
+

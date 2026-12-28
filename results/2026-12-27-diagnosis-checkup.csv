@@ -1,0 +1,42 @@
+group,name,tone,kind,zone,headline,correct
+healthy,hust.edu.vn,good,,,DNS is fine and your computer can reach the website.,True
+healthy,google.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,example.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,vnexpress.net,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.wikipedia.org,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.microsoft.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.bbc.co.uk,,,,"DNS is fine, but the website could not be verified.",False
+healthy,github.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.python.org,good,,,DNS is fine and your computer can reach the website.,True
+healthy,vnu.edu.vn,good,,,DNS is fine and your computer can reach the website.,True
+healthy,tuoitre.vn,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.apple.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,stackoverflow.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.gov.uk,good,,,DNS is fine and your computer can reach the website.,True
+healthy,mit.edu,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.nytimes.com,good,,,DNS is fine and your computer can reach the website.,True
+healthy,www.lemonde.fr,good,,,DNS is fine and your computer can reach the website.,True
+control,valid.extended-dns-errors.com,bad,site,,"DNS is fine, but the web server shows a certificate for another name.",True
+control,unsigned.extended-dns-errors.com,bad,site,,"DNS is fine, but the web server shows a certificate for another name.",True
+server,allow-query-none.extended-dns-errors.com,bad,refused,allow-query-none.extended-dns-errors.com,Broken at allow-query-none.extended-dns-errors.com: the server asked refuses or reports an error.,True
+server,allow-query-localhost.extended-dns-errors.com,bad,refused,allow-query-localhost.extended-dns-errors.com,Broken at allow-query-localhost.extended-dns-errors.com: the server asked refuses or reports an error.,True
+server,v4-doc.extended-dns-errors.com,bad,silent,v4-doc.extended-dns-errors.com,Broken at v4-doc.extended-dns-errors.com: the server asked is silent.,True
+server,v6-doc.extended-dns-errors.com,bad,noaddress,v6-doc.extended-dns-errors.com,Broken at v6-doc.extended-dns-errors.com: no address is known for any of its servers.,True
+server,not-auth.extended-dns-errors.com,bad,refused,not-auth.extended-dns-errors.com,Broken at not-auth.extended-dns-errors.com: the server asked refuses or reports an error.,True
+signature,ds-bad-tag.extended-dns-errors.com,bad,signature,ds-bad-tag.extended-dns-errors.com,Broken at ds-bad-tag.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,ds-bad-key-algo.extended-dns-errors.com,bad,signature,ds-bad-key-algo.extended-dns-errors.com,Broken at ds-bad-key-algo.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,ds-bogus-digest-value.extended-dns-errors.com,bad,signature,ds-bogus-digest-value.extended-dns-errors.com,Broken at ds-bogus-digest-value.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-zsk.extended-dns-errors.com,bad,signature,no-zsk.extended-dns-errors.com,Broken at no-zsk.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-ksk.extended-dns-errors.com,bad,signature,no-ksk.extended-dns-errors.com,Broken at no-ksk.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-dnskey.extended-dns-errors.com,bad,signature,no-dnskey.extended-dns-errors.com,Broken at no-dnskey.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,bad-zsk.extended-dns-errors.com,bad,signature,bad-zsk.extended-dns-errors.com,Broken at bad-zsk.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,bad-ksk.extended-dns-errors.com,bad,signature,bad-ksk.extended-dns-errors.com,Broken at bad-ksk.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-dnskey-rrsig.extended-dns-errors.com,bad,signature,no-dnskey-rrsig.extended-dns-errors.com,Broken at no-dnskey-rrsig.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,bad-dnskey-rrsig.extended-dns-errors.com,bad,signature,bad-dnskey-rrsig.extended-dns-errors.com,Broken at bad-dnskey-rrsig.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-rrsig-all.extended-dns-errors.com,bad,signature,no-rrsig-all.extended-dns-errors.com,Broken at no-rrsig-all.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,no-rrsig-a.extended-dns-errors.com,bad,signature,no-rrsig-a.extended-dns-errors.com,Broken at no-rrsig-a.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,rrsig-exp-all.extended-dns-errors.com,bad,signature,rrsig-exp-all.extended-dns-errors.com,Broken at rrsig-exp-all.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,rrsig-exp-a.extended-dns-errors.com,bad,signature,rrsig-exp-a.extended-dns-errors.com,Broken at rrsig-exp-a.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,rrsig-exp-before-all.extended-dns-errors.com,bad,signature,rrsig-exp-before-all.extended-dns-errors.com,Broken at rrsig-exp-before-all.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,rrsig-not-yet-all.extended-dns-errors.com,bad,signature,rrsig-not-yet-all.extended-dns-errors.com,Broken at rrsig-not-yet-all.extended-dns-errors.com: bad DNSSEC signature.,True
+signature,rrsig-not-yet-a.extended-dns-errors.com,bad,signature,rrsig-not-yet-a.extended-dns-errors.com,Broken at rrsig-not-yet-a.extended-dns-errors.com: bad DNSSEC signature.,True

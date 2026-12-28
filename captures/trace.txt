@@ -1,0 +1,66 @@
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> @1.1.1.1 +trace +additional hust.edu.vn
+; (1 server found)
+;; global options: +cmd
+.			513477	IN	NS	a.root-servers.net.
+.			513477	IN	NS	b.root-servers.net.
+.			513477	IN	NS	c.root-servers.net.
+.			513477	IN	NS	d.root-servers.net.
+.			513477	IN	NS	e.root-servers.net.
+.			513477	IN	NS	f.root-servers.net.
+.			513477	IN	NS	g.root-servers.net.
+.			513477	IN	NS	h.root-servers.net.
+.			513477	IN	NS	i.root-servers.net.
+.			513477	IN	NS	j.root-servers.net.
+.			513477	IN	NS	k.root-servers.net.
+.			513477	IN	NS	l.root-servers.net.
+.			513477	IN	NS	m.root-servers.net.
+.			513477	IN	RRSIG	NS 8 0 518400 20270104140000 20261222130000 8763 . Tu1Dsa6OpZeET1rEXqMDTajs6R+NQ9IRcXl0MKlLorR76c3b97xVa+vZ oDpc7hM/helJ0ZrpO4QELJZ7jLFWlzhIS8DYCOAt4OslGX/jceEWGHvr NfZRaxeQdVkpyMK99HMUl+AKqANQlIq6iBuOCgpvk4gs+C3ObWBuBljY 1OWiyleBTJ1BUn70gXHi50OeKd8JFgr7LLupxaz7QAIKWKCobKoturFU eFLDkMN7INyg7ecFwgqGxbCUpOARjPumvLTH7m2ihLM4sYHPUcZeSzEr 3k7u97YgS5lg5VOILj1rleyH/xBpMAt8pa+ZuZcY8n/GeXCaBEX5KkGN rcQORg==
+;; Received 525 bytes from 1.1.1.1#53(1.1.1.1) in 219 ms
+
+vn.			172800	IN	NS	a.dns-servers.vn.
+vn.			172800	IN	NS	b.dns-servers.vn.
+vn.			172800	IN	NS	c.dns-servers.vn.
+vn.			172800	IN	NS	d.dns-servers.vn.
+vn.			172800	IN	NS	e.dns-servers.vn.
+vn.			172800	IN	NS	f.dns-servers.vn.
+vn.			172800	IN	NS	g.dns-servers.vn.
+vn.			172800	IN	NS	h.dns-servers.vn.
+vn.			86400	IN	DS	16196 8 2 CB68C5384104B31E1D9CBC1C45F861A92CDA9D8121AFE76F9A897852 7983FD99
+vn.			86400	IN	DS	16196 8 4 276643F5EF43A0610277C06CC5261056728450B1584B34F6D19F4C5B D9DD1DEFF2D5D3CB805B86718B1E0778682AFE91
+vn.			86400	IN	RRSIG	DS 8 1 86400 20270104140000 20261222130000 8763 . LYa+yC4Utx63ORjFDd8Xv3+z8jBcwigwZStky20/o9eAdVcAj+hVgZqa sEXrAFMHdZdGPY8Cb+I2b1zxaup/kqnbrS14Go0w/ATvr0BrtyS5oQR3 4J5r/cvE25ZMHVKYk/bcKl0qT4lwvz2skHJqjdKrnhW3nJtLERRru2M8 /lnSo3+pli/WHC/l+S4pApk0vQf7Z3EqRXg2YPRd0nZ92gIUVnQHr1B3 HaHZdZqjQDpekdQNUhGkVpltf1fmsKUGkEOC30lHpXasCRLzCQfRm6SD KNKxvcXvT2SiScxA2vGg2CQd7eNuxQ+JPeJcbuJWPAYcq/QALXNeFsqM W1OdTg==
+a.dns-servers.vn.	172800	IN	A	194.0.1.18
+b.dns-servers.vn.	172800	IN	A	203.119.73.105
+c.dns-servers.vn.	172800	IN	A	203.119.38.105
+d.dns-servers.vn.	172800	IN	A	203.119.44.105
+e.dns-servers.vn.	172800	IN	A	203.119.60.105
+f.dns-servers.vn.	172800	IN	A	203.119.68.105
+g.dns-servers.vn.	172800	IN	A	204.61.216.115
+h.dns-servers.vn.	172800	IN	A	202.47.142.105
+a.dns-servers.vn.	172800	IN	AAAA	2001:678:4::12
+b.dns-servers.vn.	172800	IN	AAAA	2001:dc8:1:2::105
+c.dns-servers.vn.	172800	IN	AAAA	2001:dc8:c000:7::105
+d.dns-servers.vn.	172800	IN	AAAA	2001:dc8:8000:2::105
+e.dns-servers.vn.	172800	IN	AAAA	2001:dc8:1000:2::105
+f.dns-servers.vn.	172800	IN	AAAA	2001:dc8:d000:2::105
+g.dns-servers.vn.	172800	IN	AAAA	2001:500:14:6115:ad::1
+h.dns-servers.vn.	172800	IN	AAAA	2001:dc8:6000::105
+;; Received 931 bytes from 199.7.91.13#53(d.root-servers.net) in 59 ms
+
+hust.edu.vn.		43200	IN	NS	dns1.hust.edu.vn.
+hust.edu.vn.		43200	IN	NS	dns.hust.edu.vn.
+CDON0HPUUB4VJIFBS34KNOG7GRFHBMHO.edu.vn. 5400 IN NSEC3 1 1 0 - CNNSOFUCFFELV8MSIAD5PCCN9DPJRSSV NS SOA RRSIG DNSKEY NSEC3PARAM TYPE65534
+CDON0HPUUB4VJIFBS34KNOG7GRFHBMHO.edu.vn. 5400 IN RRSIG NSEC3 8 3 5400 20270110044022 20261211041752 49554 edu.vn. JYgkltoHtfmDad8EE4iqgSAMVBn1ieuEcgLzq5ZsAMxp6DRoWRibfCdz pEvs3tkLdAUUwg0PMndznLV9KiluCKuRyNVWXIvCnz2klHIrBIDU4SMr LJ3LWOygIMgJhTz+FadV8yi+HAFRkdIGBzhb4zmqHcI54qK3gArKan1q wuc=
+M0LMH50G50IKLB13K45S7TODJ6ONTRDQ.edu.vn. 5400 IN NSEC3 1 1 0 - M1PT92CIQ9AGTELREP8TLRLTHVK1QM5K NS DS RRSIG
+M0LMH50G50IKLB13K45S7TODJ6ONTRDQ.edu.vn. 5400 IN RRSIG NSEC3 8 3 5400 20270103083507 20261204080635 49554 edu.vn. LLbUscZ+yrjBTzPEAVQeav4I4xob4YfVB0hT1WD+Wbxa50Z/17VVkMjj s9o8FT7OxCiB9j8KrIyDvHFaqvTRYgUV8Zr6nfRX6PnTzvulCF5nnyGs FElvBh07zHxY8pIjBX59Gr+FB/e6HXdWeAZhcLJSK4Lc0ZEoZRSY3C2a dJ8=
+dns.hust.edu.vn.	43200	IN	A	202.191.57.194
+dns1.hust.edu.vn.	43200	IN	A	202.191.56.194
+;; Received 662 bytes from 203.119.73.105#53(b.dns-servers.vn) in 7 ms
+
+hust.edu.vn.		3600	IN	A	202.191.59.134
+hust.edu.vn.		3600	IN	NS	dns1.hust.edu.vn.
+hust.edu.vn.		3600	IN	NS	dns.hust.edu.vn.
+dns.hust.edu.vn.	3600	IN	A	202.191.57.194
+dns1.hust.edu.vn.	3600	IN	A	202.191.56.194
+;; Received 125 bytes from 202.191.56.194#53(dns1.hust.edu.vn) in 31 ms
+

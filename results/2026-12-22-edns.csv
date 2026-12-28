@@ -1,0 +1,9 @@
+name,runs,edns_failed,edns_tcp,edns_queries,edns_bytes_median,edns_ms_median,edns_timeouts,no_edns_failed,no_edns_tcp,no_edns_queries,no_edns_bytes_median,no_edns_ms_median,no_edns_timeouts
+hust.edu.vn,5,0,0,15,766,118.3,0,0,3,18,1157,234.7,0
+google.com,5,0,0,16,1177,316.1,1,0,1,16,808,171.8,0
+example.com,5,0,0,15,1267,182.8,0,0,1,16,898,301.6,0
+vnexpress.net,5,0,0,30,1786,246.3,0,0,4,34,2180,404.1,0
+www.wikipedia.org,5,0,0,25,1044,621.8,0,0,0,25,989,740.1,0
+www.microsoft.com,5,0,0,47,3493,791.8,2,0,10,55,4067,822.2,0
+www.bbc.co.uk,5,0,0,35,2386,599.5,0,0,4,39,2790,775.7,0
+khong-ton-tai-xyz123.com,5,0,0,10,975,156.7,0,0,1,11,617,147.2,0

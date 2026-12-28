@@ -1,0 +1,3 @@
+# resolver/ và checkup.py không cần thư viện nào. Danh sách này chỉ cho trang demo và test.
+streamlit==1.44.1
+pytest>=8

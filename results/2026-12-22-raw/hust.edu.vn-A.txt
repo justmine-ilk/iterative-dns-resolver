@@ -1,0 +1,110 @@
+### resolver
+{
+  "status": "NOERROR",
+  "error": "",
+  "answers": [
+    {
+      "name": "hust.edu.vn",
+      "type": "A",
+      "ttl": 3600,
+      "data": "202.191.59.134"
+    }
+  ],
+  "chain": [],
+  "queries": 3,
+  "elapsed_ms": 163.3,
+  "steps": [
+    {
+      "depth": 0,
+      "zone": "",
+      "ns": "a.root-servers.net",
+      "server": "198.41.0.4",
+      "name": "hust.edu.vn",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone vn: 8 NS, 8 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 532,
+          "rtt_ms": 67.2,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "vn",
+      "ns": "a.dns-servers.vn",
+      "server": "194.0.1.18",
+      "name": "hust.edu.vn",
+      "type": "A",
+      "kind": "REFERRAL",
+      "detail": "hỏi tiếp zone hust.edu.vn: 2 NS, 2 NS có glue dùng được",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 131,
+          "rtt_ms": 68.0,
+          "aa": false,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    },
+    {
+      "depth": 0,
+      "zone": "hust.edu.vn",
+      "ns": "dns1.hust.edu.vn",
+      "server": "202.191.56.194",
+      "name": "hust.edu.vn",
+      "type": "A",
+      "kind": "ANSWER",
+      "detail": "1 bản ghi cho hust.edu.vn",
+      "packets": [
+        {
+          "proto": "udp",
+          "size": 125,
+          "rtt_ms": 27.6,
+          "aa": true,
+          "tc": false,
+          "rcode": 0
+        }
+      ]
+    }
+  ]
+}
+
+### dig @1.1.1.1
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 26354
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+hust.edu.vn.		2794	IN	A	202.191.59.134
+
+;; Query time: 32 msec
+;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 56
+
+
+### dig +norecurse @202.191.56.194 hust.edu.vn
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54748
+;; flags: qr aa; QUERY: 1, ANSWER: 1, AUTHORITY: 2, ADDITIONAL: 3
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; ANSWER SECTION:
+hust.edu.vn.		3600	IN	A	202.191.59.134
+
+;; Query time: 32 msec
+;; SERVER: 202.191.56.194#53(202.191.56.194) (UDP)
+;; WHEN: Tue Dec 22 16:04:19 UTC 2026
+;; MSG SIZE  rcvd: 125
+
